@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Bektaş</h1>
-<h3 align="center">A Computer Engineering student at Isparta Uygulamalı Bilimler University | Aspiring System Engineer & DevOps Enthusiast</h3>
+<h3 align="center">A Computer Engineering student at Isparta Uygulamalı Bilimler University</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bektaskraa&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -31,8 +31,8 @@
 
 <h3 align="left">🚀 Currently:</h3>
 <ul>
-  <li>Working on <a href="https://github.com/bektaskraa/isubu-obs">isubu-obs</a></li>
-  <li>Learning <b>React</b></li>
+  <li>Working on <a href="https://github.com/bektaskraa/isubu-obs">isubu-obs</a> & <a href="https://github.com/uniDevrim/ExamIDE">exam-ide</a></li>
+  <li>Learning <b>GO</b></li>
   <li>Exploring System Engineering & DevOps practices</li>
 </ul>
 
