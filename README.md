@@ -13,4 +13,4 @@ Computer Engineering student at Isparta University of Applied Sciences. Interest
 
 **Contact**
 - Email: [bektaskara4@gmail.com](mailto:bektaskara4@gmail.com)
-- [LinkedIn](https://linkedin.com/in/bektaskra) · [Twitter](https://twitter.com/bektaskra)
+- [LinkedIn](https://www.linkedin.com/in/bektaskara/) · [Instagram](https://instagram.com/bektas.kra) · [Discord](https://discord.gg/bektaskra)
